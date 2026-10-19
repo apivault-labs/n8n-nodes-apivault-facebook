@@ -86,3 +86,15 @@ Page URL. The workflow is inactive by default and contains no credentials.
 ## Keywords
 
 `facebook-scraper` `facebook-profile` `facebook-page` `social-media-scraper` `lead-generation` `b2b-prospecting` `no-login` `contact-enrichment` `marketing` `n8n` `apify`
+
+<!-- apivault-integrations:start -->
+## Hosted Actor and integrations
+
+- [Run Facebook Profile & Posts Scraper — No Login, Emails & Phones on Apify](https://apify.com/apivault_labs/facebook-profile-scraper).
+- [Current pricing and usage terms](https://apify.com/apivault_labs/facebook-profile-scraper/pricing).
+- [n8n community package: n8n-nodes-apivault-facebook](https://www.npmjs.com/package/n8n-nodes-apivault-facebook).
+- [Python client](https://github.com/apivault-labs/facebook-profile-scraper-python).
+- [n8n source and usage](https://github.com/apivault-labs/apivault-labs/tree/main/community-nodes/n8n-nodes-apivault-facebook).
+
+An Apify account and API token are required. Hosted Actor/platform charges apply. npm publication is not n8n verification or confirmation of n8n Cloud availability.
+<!-- apivault-integrations:end -->
